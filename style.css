@@ -1,0 +1,156 @@
+/* LE BISTROT DORÉ — Styles personnalisés (par-dessus Bootstrap)
+   Palette : noir/anthracite, doré/moutarde, crème */
+
+:root {
+  --color-dark: #1F1B16;    
+  --color-gold: #C8A24A;     
+  --color-cream: #FAF6EF;   
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: #2E2A26;
+}
+
+h1, h2, h3, h4, h5,
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+}
+
+/* 1. BARRE DE NAVIGATION */
+.navbar {
+  background-color: var(--color-dark);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff !important;
+}
+
+.navbar-brand span {
+  color: var(--color-gold);
+}
+
+.navbar-nav .nav-link {
+  color: #EDE7DD !important;
+  font-weight: 600;
+  margin-left: 1rem;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--color-gold) !important;
+}
+
+/* 2. SECTION HÉROS */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Assurer la lisibilité du texte sur l'image */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(31,27,22,0.55) 0%, rgba(31,27,22,0.75) 100%);
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-gold);
+  margin-bottom: 0.8rem;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+}
+
+/* SECTIONS — TITRES */
+.section-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-gold);
+  margin-bottom: 0.5rem;
+}
+
+/* 3. SECTION MENU — CARTES DES PLATS */
+.menu-card {
+  border: none;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-card .badge {
+  font-family: "Playfair Display", serif;
+  background-color: var(--color-gold) !important;
+  color: var(--color-dark) !important;
+}
+
+/* 5. FORMULAIRE DE CONTACT */
+.btn-warning {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+.btn-warning:hover {
+  background-color: #b08e3c;
+  border-color: #b08e3c;
+  color: var(--color-dark);
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--color-dark);
+}
+
+/* 6. PIED DE PAGE */
+footer {
+  background-color: var(--color-dark);
+}
+
+.social-icons a {
+  font-size: 1.25rem;
+  transition: color 0.2s ease;
+}
+
+.social-icons a:hover {
+  color: var(--color-gold) !important;
+}
+
+/* AJUSTEMENTS RESPONSIVE */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    text-align: left;
+    padding-top: 0.5rem;
+  }
+
+  .navbar-nav .nav-link {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
